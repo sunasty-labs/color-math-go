@@ -24,7 +24,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://github.com/bsulyan/sunasty-color-math-go",
+      "identifier": "https://github.com/sunasty-labs/color-math-go",
       "relation": "isDerivedFrom",
       "scheme": "url"
     }

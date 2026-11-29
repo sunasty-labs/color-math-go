@@ -1,3 +1,3 @@
-module github.com/bsulyan/sunasty-color-math-go
+module github.com/sunasty-labs/color-math-go
 
 go 1.21

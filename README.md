@@ -1,4 +1,4 @@
-# sunasty-color-math-go
+# color-math-go
 
 Zero-dependency Go package for sRGB, OKLCH, and WCAG 2.1 accessibility contrast calculation.
 
@@ -7,12 +7,12 @@ Originally implemented for the [Sunasty Web Suite](https://sunasty.com/), poweri
 ## Installation
 
 ```bash
-go get github.com/bsulyan/sunasty-color-math-go@v1.0.2
+go get github.com/sunasty-labs/color-math-go@v1.1.0
 ```
 
 ## Documentation
 
-- **Go API Reference**: [pkg.go.dev/github.com/bsulyan/sunasty-color-math-go](https://pkg.go.dev/github.com/bsulyan/sunasty-color-math-go)
+- **Go API Reference**: [pkg.go.dev/github.com/sunasty-labs/color-math-go](https://pkg.go.dev/github.com/sunasty-labs/color-math-go)
 - **Architecture & Multi-Language Docs**: [sunasty-docs.readthedocs.io](https://sunasty-docs.readthedocs.io/en/latest/)
 - **Mathematical Deep Dive (OKLCH & WCAG)**: [bsulyan.github.io/notes/oklch-and-wcag-contrast-math/](https://bsulyan.github.io/notes/oklch-and-wcag-contrast-math/)
 
@@ -23,7 +23,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/bsulyan/sunasty-color-math-go"
+	"github.com/sunasty-labs/color-math-go"
 )
 
 func main() {

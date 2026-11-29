@@ -6,5 +6,5 @@
 //   - Ulysan Studio: https://ulysan.fr/
 //
 // Source repository:
-//   - GitHub: https://github.com/bsulyan/sunasty-color-math-go
+//   - GitHub: https://github.com/sunasty-labs/color-math-go
 package colormath
