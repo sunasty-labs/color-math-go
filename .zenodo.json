@@ -1,10 +1,10 @@
 {
-  "title": "sunasty-color-math-go: sRGB, OKLCH, and WCAG 2.1 Contrast Calculation in Go",
+  "title": "color-math-go: sRGB, OKLCH, and WCAG 2.1 Contrast Calculation in Go",
   "description": "Zero-dependency Go module for sRGB gamma linearization, OKLCH conversions, and WCAG 2.1 accessibility contrast calculation. Developed for the Sunasty web tools platform.",
   "creators": [
     {
       "name": "Sulyan, Bastien",
-      "affiliation": "Sunasty"
+      "affiliation": "Sunasty Labs"
     }
   ],
   "access_right": "open",
@@ -19,7 +19,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://sunasty.com",
+      "identifier": "https://sunasty.com/color-picker/",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
